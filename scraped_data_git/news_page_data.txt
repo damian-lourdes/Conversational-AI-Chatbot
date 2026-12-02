@@ -1,6 +1,14 @@
 URL: https://jindal.utdallas.edu/news/
 
 News Posts:
+Title: Jindal School’s AI Biz Club Earns Three Awards at Global IBM Z Datathon
+Title Link: https://jindal.utdallas.edu/news/jindal-schools-ai-biz-club-earns-three-awards-at-global-ibm-z-datathon/
+Excerpt: The AI Biz Student Club at the Naveen Jindal School of Management earned three University Excellence Awards at the IBM Z Datathon 2026, a worldwide student competition run by the Shooting Stars Foundation. The awards, announced by the foundation on Nov. 12, recognized the club in three categories: Highest Participation Award, Americas: for hosting more […]
+Meta Details: December 1st, 2026 |Academics,Students
+Image URL: https://jindal.utdallas.edu/files/2026/12/ai_biz_club_datathon_fall_2026_630x630.jpg
+
+==================================================
+
 Title: UT Dallas Alumnus Demonstrates a Lifetime of Learning
 Title Link: https://jindal.utdallas.edu/news/ut-dallas-alumnus-demonstrates-a-lifetime-of-learning/
 Excerpt: At 76, James Miller Jr., MS’99, is returning to graduate school. The Jindal School alumnus reflects on the UT Dallas professors who shaped his career and the value of lifelong learning.
@@ -150,14 +158,6 @@ Title Link: https://jindal.utdallas.edu/news/dallas-financial-growth-opens-doors
 Excerpt: According to data recently released by the Federal Reserve Bank of Dallas, jobs in the financial activities sector — which includes finance, insurance and real estate — accounted for 10.1% of all employment in metro Dallas in June. For students considering a career in finance, that concentration — surpassing metro New York’s 9.9% — gives […]
 Meta Details: September 10th, 2026 |Academics,Alumni
 Image URL: https://jindal.utdallas.edu/files/2026/09/finance_alumni_profile_fall_2026_630x630.png
-
-==================================================
-
-Title: Jindal School Cybersecurity Professor Named ISSA Senior Member
-Title Link: https://jindal.utdallas.edu/news/jindal-school-cybersecurity-professor-named-issa-senior-member/
-Excerpt: As organizations face more frequent and sophisticated digital threats, they increasingly need professionals who can manage cybersecurity risks. Students preparing for those roles through the Bachelor of Science in Cybersecurity and Risk Management program at the Naveen Jindal School of Management can learn from a faculty member recently recognized for her expertise and leadership in […]
-Meta Details: September 1st, 2026 |Academics,Faculty
-Image URL: https://jindal.utdallas.edu/files/2026/08/renita_murimi_headshot_630x630.png
 
 ==================================================
 
