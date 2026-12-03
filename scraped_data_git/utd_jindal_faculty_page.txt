@@ -737,7 +737,7 @@ feng.zhao@utdallas.edu|(972) 883-5815|JSOM 14.508
 Professor, Information Systems
 ericz@utdallas.edu|(972) 883-5914|JSOM 3.404
 
-Assistant Professor, Finance and Managerial Economics
+Associate Professor, Finance and Managerial Economics
 hongda.zhong@utdallas.edu|(972) 883-4785|JSOM 14.314
 
 Assistant Professor, Finance and Managerial Economics
@@ -2237,7 +2237,7 @@ ericz@utdallas.edu
 JSOM 3.404
 
 Hongda  Zhong
-Assistant Professor, Finance and Managerial Economics
+Associate Professor, Finance and Managerial Economics
 hongda.zhong@utdallas.edu
 (972) 883-4785
 JSOM 14.314
