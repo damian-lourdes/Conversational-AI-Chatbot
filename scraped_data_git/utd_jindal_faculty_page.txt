@@ -9,7 +9,7 @@ Professor of Instruction, Operations Management
 salborz@utdallas.edu|(972) 883-6455|JSOM 1.911
 
 Associate Professor of Practice, Director, BS Human Resource Management, Organizations, Strategy and International Management
-dale.albrecht@utdallas.edu|(972) 883-5011|JSOM 4.210
+dale.albrecht@utdallas.edu|(972) 883-5011|JSOM 22.421
 
 Professor, Accounting
 ashiq.ali@utdallas.edu|(972) 883-6360|JSOM 4.434
@@ -57,7 +57,7 @@ Clinical Associate Professor, Information Systems
 judd.bradbury@utdallas.edu|(972) 883-4873|JSOM 3.220
 
 Professor of Instruction, Operations Management
-monica.brussolo@utdallas.edu|(972) 883-4411|JSOM 11.105C
+monica.brussolo@utdallas.edu|(972) 883-4411|JSOM 22.306A
 
 Professor, Operations Management
 metin@utdallas.edu|(972) 883-6361|JSOM 3.701
@@ -171,7 +171,7 @@ Assistant Area Coordinator, Organizations, Strategy and International Management
 maria.hasenhuttl@utdallas.edu|(972) 883-5898|JSOM 4.202
 
 Associate Professor of Practice, Director, BS Cybersecurity and Risk Management, Finance and Managerial Economics, Information Systems
-steven.haynes@utdallas.edu|(972) 883-5038|JSOM 14.401
+steven.haynes@utdallas.edu|(972) 883-5038|JSOM 22.306E
 
 Clinical Professor Emeritus, Information Systems
 william.hefley@utdallas.edu|(972) 883-5006|JSOM 23.343
@@ -222,7 +222,7 @@ Associate Professor, Accounting
 suryaj@utdallas.edu|(972) 883-6370|JSOM 4.806
 
 Professor of Instruction, Operations Management
-vaidy@utdallas.edu|(972) 883-6363|JSOM 3.409
+vaidy@utdallas.edu|(972) 883-6363|JSOM 22.306B
 
 Assistant Professor, Accounting
 junyoung.jeong@utdallas.edu||JSOM 4.420
@@ -423,7 +423,7 @@ Associate Professor of Practice, Organizations, Strategy and International Manag
 paul.nichols@utdallas.edu|(972) 883-5057|JSOM 4.212
 
 Associate Professor of Instruction, Director, Undergraduate Finance Program, Finance and Managerial Economics
-hiro.nishi@utdallas.edu|(972) 883-5893|JSOM 14.328
+hiro.nishi@utdallas.edu|(972) 883-5893|JSOM 22.306C
 
 Clinical Professor, Organizations, Strategy and International Management
 larry.norton@utdallas.edu|(972) 883-5809|JSOM 1.519
@@ -782,7 +782,7 @@ Dale  Albrecht
 Associate Professor of Practice, Director, BS Human Resource Management, Organizations, Strategy and International Management
 dale.albrecht@utdallas.edu
 (972) 883-5011
-JSOM 4.210
+JSOM 22.421
 
 Ashiq  Ali
 Professor, Accounting
@@ -878,7 +878,7 @@ Monica  Brussolo
 Professor of Instruction, Operations Management
 monica.brussolo@utdallas.edu
 (972) 883-4411
-JSOM 11.105C
+JSOM 22.306A
 
 Metin  Cakanyildirim
 Professor, Operations Management
@@ -1106,7 +1106,7 @@ Steven  Haynes
 Associate Professor of Practice, Director, BS Cybersecurity and Risk Management, Finance and Managerial Economics, Information Systems
 steven.haynes@utdallas.edu
 (972) 883-5038
-JSOM 14.401
+JSOM 22.306E
 
 William  Hefley
 Clinical Professor Emeritus, Information Systems
@@ -1208,7 +1208,7 @@ Vaidyanathan  Jayaraman
 Professor of Instruction, Operations Management
 vaidy@utdallas.edu
 (972) 883-6363
-JSOM 3.409
+JSOM 22.306B
 
 Junyoung  Jeong
 Assistant Professor, Accounting
@@ -1610,7 +1610,7 @@ Hiro  Nishi
 Associate Professor of Instruction, Director, Undergraduate Finance Program, Finance and Managerial Economics
 hiro.nishi@utdallas.edu
 (972) 883-5893
-JSOM 14.328
+JSOM 22.306C
 
 Larry W. Norton
 Clinical Professor, Organizations, Strategy and International Management

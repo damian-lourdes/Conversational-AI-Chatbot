@@ -1,6 +1,14 @@
 URL: https://jindal.utdallas.edu/news/
 
 News Posts:
+Title: CMC Helps Jindal School Students Make Connections That Lead to Careers
+Title Link: https://jindal.utdallas.edu/news/cmc-helps-jindal-school-students-make-connections-that-lead-to-careers/
+Excerpt: Jindal School students listen to a presentation during a Career Management Center-sponsored site visit to EssilorLuxottica. Despite an increasingly challenging job market for recent college graduates, one complicated by artificial intelligence’s disruption of the hiring process, students at the Naveen Jindal School of Management are finding ways to stand out from the crowd, secure internships […]
+Meta Details: December 4th, 2026 |Featured,Students
+Image URL: https://jindal.utdallas.edu/files/2026/12/essilorluxottica_cmc_site_visit_square_630x630.jpg
+
+==================================================
+
 Title: Jindal School’s AI Biz Club Earns Three Awards at Global IBM Z Datathon
 Title Link: https://jindal.utdallas.edu/news/jindal-schools-ai-biz-club-earns-three-awards-at-global-ibm-z-datathon/
 Excerpt: The AI Biz Student Club at the Naveen Jindal School of Management earned three University Excellence Awards at the IBM Z Datathon 2026, a worldwide student competition run by the Shooting Stars Foundation. The awards, announced by the foundation on Nov. 12, recognized the club in three categories: Highest Participation Award, Americas: for hosting more […]
@@ -28,7 +36,7 @@ Image URL: https://jindal.utdallas.edu/files/2026/11/finance_lab_drc_collaborati
 Title: UT Dallas Invites Public to Dec. 2 Dedication of New Davidson Building
 Title Link: https://jindal.utdallas.edu/news/ut-dallas-invites-public-to-dec-2-dedication-of-new-davidson-building/
 Excerpt: The University of Texas at Dallas will celebrate the dedication of the new Charles and Nancy Davidson Building on Dec. 2 at 1:30 p.m. at the Naveen Jindal School of Management. This event is free and open to the public. Community members, alumni, students, faculty and staff are invited to attend. The dedication marks a […]
-Meta Details: November 16th, 2026 |Events,Featured
+Meta Details: November 16th, 2026 |Events
 Image URL: https://jindal.utdallas.edu/files/2026/11/davidson_building_630x630.jpg
 
 ==================================================
@@ -150,14 +158,6 @@ Title Link: https://jindal.utdallas.edu/news/faculty-led-trip-to-london-explores
 Excerpt: A recent faculty-led trip to London introduced students from The University of Texas at Dallas not only to a radically different healthcare system but also to the value of experiencing another country and culture firsthand. Funded by UT Dallas’ Office of International Education, the program brought together students from the BS in Healthcare Management program […]
 Meta Details: September 16th, 2026 |Academics,Students
 Image URL: https://jindal.utdallas.edu/files/2026/09/2026_summer_heathcare_management_london_a_630x630.jpg
-
-==================================================
-
-Title: Dallas’ Financial Growth Opens Doors for Jindal School Finance Students
-Title Link: https://jindal.utdallas.edu/news/dallas-financial-growth-opens-doors-for-jindal-school-finance-students/
-Excerpt: According to data recently released by the Federal Reserve Bank of Dallas, jobs in the financial activities sector — which includes finance, insurance and real estate — accounted for 10.1% of all employment in metro Dallas in June. For students considering a career in finance, that concentration — surpassing metro New York’s 9.9% — gives […]
-Meta Details: September 10th, 2026 |Academics,Alumni
-Image URL: https://jindal.utdallas.edu/files/2026/09/finance_alumni_profile_fall_2026_630x630.png
 
 ==================================================
 

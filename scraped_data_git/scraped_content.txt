@@ -1781,9 +1781,9 @@ Context: Upcoming Events
 	- Text: Upcoming Events
 	  Href: https://calendar.utdallas.edu/department/jindal/calendar/day?card_size=small&days=366&experience=
 
-Context: Fall 2026 End of Semester Celebrations
-	- Text: Fall 2026 End of Semester Celebrations
-	  Href: https://calendar.utdallas.edu/event/fall-2026-end-of-semester-celebrations
+Context: UT Dallas University Address
+	- Text: UT Dallas University Address
+	  Href: https://calendar.utdallas.edu/event/ut-dallas-university-address
 
 Context: PLF Fall Graduation Alumni Dinner
 	- Text: PLF Fall Graduation Alumni Dinner
