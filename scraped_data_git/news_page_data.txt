@@ -1,6 +1,14 @@
 URL: https://jindal.utdallas.edu/news/
 
 News Posts:
+Title: Jindal School Students Win National AI Revenue Challenge
+Title Link: https://jindal.utdallas.edu/news/jindal-school-students-win-national-ai-revenue-challenge/
+Excerpt: Two Jindal School students won the inaugural Bryant AI Revenue Challenge with an innovative system that combines artificial intelligence and human judgment to help sales professionals improve their effectiveness and increase revenue.
+Meta Details: December 7th, 2026 |Academics,Featured,Students
+Image URL: https://jindal.utdallas.edu/files/2026/12/bryant_ai_revwenue_challenge_2026_630x630.jpg
+
+==================================================
+
 Title: CMC Helps Jindal School Students Make Connections That Lead to Careers
 Title Link: https://jindal.utdallas.edu/news/cmc-helps-jindal-school-students-make-connections-that-lead-to-careers/
 Excerpt: Jindal School students listen to a presentation during a Career Management Center-sponsored site visit to EssilorLuxottica. Despite an increasingly challenging job market for recent college graduates, one complicated by artificial intelligence’s disruption of the hiring process, students at the Naveen Jindal School of Management are finding ways to stand out from the crowd, secure internships […]
@@ -44,7 +52,7 @@ Image URL: https://jindal.utdallas.edu/files/2026/11/davidson_building_630x630.j
 Title: UT Dallas Entrepreneurship Programs Rank Among World’s Top 25
 Title Link: https://jindal.utdallas.edu/news/ut-dallas-entrepreneurship-programs-rank-among-worlds-top-25/
 Excerpt: The Naveen Jindal School of Management at The University of Texas at Dallas has been ranked among the world’s top 25 graduate and undergraduate entrepreneurship programs in The Princeton Review’s 2027 rankings. The Jindal School ranked No. 14 worldwide, No. 13 overall in the U.S. and No. 8 among U.S. public universities for graduate entrepreneurship. […]
-Meta Details: November 13th, 2026 |Academics,Featured
+Meta Details: November 13th, 2026 |Academics
 Image URL: https://jindal.utdallas.edu/files/2026/11/2027-Rankings-Entrepreneurship-Princeton-Review-630x630-1.jpg
 
 ==================================================
@@ -150,14 +158,6 @@ Title Link: https://jindal.utdallas.edu/news/for-first-time-jindal-schools-inter
 Excerpt: For the first time in its history, the Center for Internal Auditing Excellence in the Naveen Jindal School of Management is being led by two Jindal School alumni following the appointment of Adrienne Adame, MS’10, as assistant director. Adame joins Director Matthew (Matt) Paske, BS’08, MS’10, who became director in 2026 after returning to the […]
 Meta Details: September 18th, 2026 |Academics,Faculty
 Image URL: https://jindal.utdallas.edu/files/2026/09/paske_adame_photo_630x630.png
-
-==================================================
-
-Title: Faculty-Led Trip to London Explores U.K. Healthcare System
-Title Link: https://jindal.utdallas.edu/news/faculty-led-trip-to-london-explores-u-k-healthcare-system/
-Excerpt: A recent faculty-led trip to London introduced students from The University of Texas at Dallas not only to a radically different healthcare system but also to the value of experiencing another country and culture firsthand. Funded by UT Dallas’ Office of International Education, the program brought together students from the BS in Healthcare Management program […]
-Meta Details: September 16th, 2026 |Academics,Students
-Image URL: https://jindal.utdallas.edu/files/2026/09/2026_summer_heathcare_management_london_a_630x630.jpg
 
 ==================================================
 
