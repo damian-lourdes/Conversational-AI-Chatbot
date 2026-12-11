@@ -7011,16 +7011,21 @@ Lists:
 - Contact Us
 - Counselor Locator
 - 
+- Comet Connection
+- Steps After Admission
 - Criteria
 - Application Process
 - Deadlines and Fees
 - Timeline
 - Transferring CreditsTransfer Plans
 - Transfer Plans
-- Comet Connection
-- Steps After Admission
+- Pathway ProgramsCollin College Academic AllianceSelect Transfer Enrollment Program
+- Collin College Academic Alliance
+- Select Transfer Enrollment Program
 - Applicant Types
 - Transfer Plans
+- Collin College Academic Alliance
+- Select Transfer Enrollment Program
 - Cumulative GPA and overall academic coursework and performance.
 - Preparation for and ability to be successful in the intended major.
 - Information provided in optional supplemental materials, such as:ResumeLetter(s) of recommendation (limited to a maximum of three)ApplyTexas application essay (Option C)
@@ -7057,7 +7062,7 @@ Links:
 - Application Process - https://enroll.utdallas.edu/freshman/application-process/
 - Deadlines and Fees - https://enroll.utdallas.edu/freshman/deadlines-and-fees/
 - Timeline - https://enroll.utdallas.edu/freshman/timeline/
-- Pathway Programs - https://enroll.utdallas.edu/pathway-programs/
+- Pathway Programs - https://enroll.utdallas.edu/transfer/pathway-programs/
 - Steps After Admission - https://enroll.utdallas.edu/freshman/steps-after-admission/
 - International Applicants - https://enroll.utdallas.edu/apply/international-applicants/
 - Transfer - #
@@ -7067,7 +7072,7 @@ Links:
 - Deadlines and Fees - https://enroll.utdallas.edu/transfer/deadlines-and-fees/
 - Timeline - https://enroll.utdallas.edu/transfer/timeline/
 - Transferring Credits - https://enroll.utdallas.edu/transfer/transferring-credits/
-- Pathway Programs - https://enroll.utdallas.edu/pathway-programs/
+- Pathway Programs - https://enroll.utdallas.edu/transfer/pathway-programs/
 - Comet Connection - https://enroll.utdallas.edu/transfer/comet-connection/
 - Steps After Admission - https://enroll.utdallas.edu/transfer/steps-after-admission/
 - International Applicants - https://enroll.utdallas.edu/apply/international-applicants/
@@ -7079,7 +7084,7 @@ Links:
 - Visit UT Dallas - https://enroll.utdallas.edu/visit/
 - Tours - https://enroll.utdallas.edu/visit/tours/
 - Events - https://enroll.utdallas.edu/visit/events/
-- Scholars Day - https://enroll.utdallas.edu/scholars-day/
+- Scholars Day - https://enroll.utdallas.edu/visit/scholars-day/
 - Preview Friday - https://enroll.utdallas.edu/visit/preview-friday/
 - Contact - #
 - Contact Us - https://enroll.utdallas.edu/contact/
@@ -7091,7 +7096,7 @@ Links:
 - Application Process - https://enroll.utdallas.edu/freshman/application-process/
 - Deadlines and Fees - https://enroll.utdallas.edu/freshman/deadlines-and-fees/
 - Timeline - https://enroll.utdallas.edu/freshman/timeline/
-- Pathway Programs - https://enroll.utdallas.edu/pathway-programs/
+- Pathway Programs - https://enroll.utdallas.edu/transfer/pathway-programs/
 - Steps After Admission - https://enroll.utdallas.edu/freshman/steps-after-admission/
 - International Applicants - https://enroll.utdallas.edu/apply/international-applicants/
 - Transfer - #
@@ -7101,7 +7106,7 @@ Links:
 - Deadlines and Fees - https://enroll.utdallas.edu/transfer/deadlines-and-fees/
 - Timeline - https://enroll.utdallas.edu/transfer/timeline/
 - Transferring Credits - https://enroll.utdallas.edu/transfer/transferring-credits/
-- Pathway Programs - https://enroll.utdallas.edu/pathway-programs/
+- Pathway Programs - https://enroll.utdallas.edu/transfer/pathway-programs/
 - Comet Connection - https://enroll.utdallas.edu/transfer/comet-connection/
 - Steps After Admission - https://enroll.utdallas.edu/transfer/steps-after-admission/
 - International Applicants - https://enroll.utdallas.edu/apply/international-applicants/
@@ -7113,7 +7118,7 @@ Links:
 - Visit UT Dallas - https://enroll.utdallas.edu/visit/
 - Tours - https://enroll.utdallas.edu/visit/tours/
 - Events - https://enroll.utdallas.edu/visit/events/
-- Scholars Day - https://enroll.utdallas.edu/scholars-day/
+- Scholars Day - https://enroll.utdallas.edu/visit/scholars-day/
 - Preview Friday - https://enroll.utdallas.edu/visit/preview-friday/
 - Contact - #
 - Contact Us - https://enroll.utdallas.edu/contact/
@@ -7126,14 +7131,17 @@ Links:
 - Office of Admission and Enrollment - https://enroll.utdallas.edu
 - Transfer Admissions - https://enroll.utdallas.edu/transfer/
 - freshman admission - https://enroll.utdallas.edu/freshman/
+- Comet Connection - https://enroll.utdallas.edu/transfer/comet-connection/
+- Steps After Admission - https://enroll.utdallas.edu/transfer/steps-after-admission/
 - Criteria - https://enroll.utdallas.edu/transfer/criteria/
 - Application Process - https://enroll.utdallas.edu/transfer/application-process/
 - Deadlines and Fees - https://enroll.utdallas.edu/transfer/deadlines-and-fees/
 - Timeline - https://enroll.utdallas.edu/transfer/timeline/
 - Transferring Credits - https://enroll.utdallas.edu/transfer/transferring-credits/
 - Transfer Plans - https://enroll.utdallas.edu/transfer/transferring-credits/transfer-plans/
-- Comet Connection - https://enroll.utdallas.edu/transfer/comet-connection/
-- Steps After Admission - https://enroll.utdallas.edu/transfer/steps-after-admission/
+- Pathway Programs - https://enroll.utdallas.edu/transfer/pathway-programs/
+- Collin College Academic Alliance - https://enroll.utdallas.edu/transfer/pathway-programs/collin-alliance/
+- Select Transfer Enrollment Program - https://enroll.utdallas.edu/transfer/pathway-programs/step/
 - Applicant Types - https://enroll.utdallas.edu/apply/
 - finaid.utdallas.edu - http://finaid.utdallas.edu
 - Additional Requirements - https://enroll.utdallas.edu/apply/international-applicants/
@@ -7350,7 +7358,7 @@ Links:
 - Application Process - https://enroll.utdallas.edu/freshman/application-process/
 - Deadlines and Fees - https://enroll.utdallas.edu/freshman/deadlines-and-fees/
 - Timeline - https://enroll.utdallas.edu/freshman/timeline/
-- Pathway Programs - https://enroll.utdallas.edu/pathway-programs/
+- Pathway Programs - https://enroll.utdallas.edu/transfer/pathway-programs/
 - Steps After Admission - https://enroll.utdallas.edu/freshman/steps-after-admission/
 - International Applicants - https://enroll.utdallas.edu/apply/international-applicants/
 - Transfer - #
@@ -7360,7 +7368,7 @@ Links:
 - Deadlines and Fees - https://enroll.utdallas.edu/transfer/deadlines-and-fees/
 - Timeline - https://enroll.utdallas.edu/transfer/timeline/
 - Transferring Credits - https://enroll.utdallas.edu/transfer/transferring-credits/
-- Pathway Programs - https://enroll.utdallas.edu/pathway-programs/
+- Pathway Programs - https://enroll.utdallas.edu/transfer/pathway-programs/
 - Comet Connection - https://enroll.utdallas.edu/transfer/comet-connection/
 - Steps After Admission - https://enroll.utdallas.edu/transfer/steps-after-admission/
 - International Applicants - https://enroll.utdallas.edu/apply/international-applicants/
@@ -7372,7 +7380,7 @@ Links:
 - Visit UT Dallas - https://enroll.utdallas.edu/visit/
 - Tours - https://enroll.utdallas.edu/visit/tours/
 - Events - https://enroll.utdallas.edu/visit/events/
-- Scholars Day - https://enroll.utdallas.edu/scholars-day/
+- Scholars Day - https://enroll.utdallas.edu/visit/scholars-day/
 - Preview Friday - https://enroll.utdallas.edu/visit/preview-friday/
 - Contact - #
 - Contact Us - https://enroll.utdallas.edu/contact/
@@ -7384,7 +7392,7 @@ Links:
 - Application Process - https://enroll.utdallas.edu/freshman/application-process/
 - Deadlines and Fees - https://enroll.utdallas.edu/freshman/deadlines-and-fees/
 - Timeline - https://enroll.utdallas.edu/freshman/timeline/
-- Pathway Programs - https://enroll.utdallas.edu/pathway-programs/
+- Pathway Programs - https://enroll.utdallas.edu/transfer/pathway-programs/
 - Steps After Admission - https://enroll.utdallas.edu/freshman/steps-after-admission/
 - International Applicants - https://enroll.utdallas.edu/apply/international-applicants/
 - Transfer - #
@@ -7394,7 +7402,7 @@ Links:
 - Deadlines and Fees - https://enroll.utdallas.edu/transfer/deadlines-and-fees/
 - Timeline - https://enroll.utdallas.edu/transfer/timeline/
 - Transferring Credits - https://enroll.utdallas.edu/transfer/transferring-credits/
-- Pathway Programs - https://enroll.utdallas.edu/pathway-programs/
+- Pathway Programs - https://enroll.utdallas.edu/transfer/pathway-programs/
 - Comet Connection - https://enroll.utdallas.edu/transfer/comet-connection/
 - Steps After Admission - https://enroll.utdallas.edu/transfer/steps-after-admission/
 - International Applicants - https://enroll.utdallas.edu/apply/international-applicants/
@@ -7406,7 +7414,7 @@ Links:
 - Visit UT Dallas - https://enroll.utdallas.edu/visit/
 - Tours - https://enroll.utdallas.edu/visit/tours/
 - Events - https://enroll.utdallas.edu/visit/events/
-- Scholars Day - https://enroll.utdallas.edu/scholars-day/
+- Scholars Day - https://enroll.utdallas.edu/visit/scholars-day/
 - Preview Friday - https://enroll.utdallas.edu/visit/preview-friday/
 - Contact - #
 - Contact Us - https://enroll.utdallas.edu/contact/
