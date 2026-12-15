@@ -1,6 +1,14 @@
 URL: https://jindal.utdallas.edu/news/
 
 News Posts:
+Title: Jindal School Honors Longest-Serving Active Faculty Member With Terrace Naming
+Title Link: https://jindal.utdallas.edu/news/jindal-school-honors-longest-serving-active-faculty-member-with-terrace-naming/
+Excerpt: The Jindal School honored Dr. Ram C. Rao for his 43 years of teaching, research and service with the naming of a faculty terrace and the establishment of a $750,000 endowed fellowship for graduate students.
+Meta Details: December 14th, 2026 |Alumni,Development,Events,Faculty,Featured
+Image URL: https://jindal.utdallas.edu/files/2026/12/ram_rao_faculty_terrace_naming_event_a_630x630.jpg
+
+==================================================
+
 Title: What Business Leaders May Be Missing in the Remote-Work Debate
 Title Link: https://jindal.utdallas.edu/news/what-business-leaders-may-be-missing-in-the-remote-work-debate/
 Excerpt: New research from the Jindal School suggests that business leaders weighing remote-work policies should look beyond how often employees come into the office and consider whom they interact with in person. The findings highlight the value of face-to-face interactions and the importance of considering individual employees’ knowledge, skills and responsibilities.
@@ -20,7 +28,7 @@ Image URL: https://jindal.utdallas.edu/files/2026/12/organ_transport_630x630.jpg
 Title: Jindal School Students Win National AI Revenue Challenge
 Title Link: https://jindal.utdallas.edu/news/jindal-school-students-win-national-ai-revenue-challenge/
 Excerpt: Two Jindal School students won the inaugural Bryant AI Revenue Challenge with an innovative system that combines artificial intelligence and human judgment to help sales professionals improve their effectiveness and increase revenue.
-Meta Details: December 7th, 2026 |Academics,Featured,Students
+Meta Details: December 7th, 2026 |Academics,Students
 Image URL: https://jindal.utdallas.edu/files/2026/12/bryant_ai_revwenue_challenge_2026_630x630.jpg
 
 ==================================================
@@ -150,14 +158,6 @@ Title Link: https://jindal.utdallas.edu/news/jain-family-fellowship-helps-jindal
 Excerpt: Chintan Dibbadahalli Kumar nearly rejected himself before anyone else had the chance. When the Naveen Jindal School of Management graduate student learned about the Jain Family Fellowship, he questioned whether he was qualified enough to receive it. He considered not applying. “Eventually, I realized that if I didn’t apply, I had already given myself a […]
 Meta Details: October 9th, 2026 |Development,Students
 Image URL: https://jindal.utdallas.edu/files/2026/10/chintan-dibbadahalli_kumar_cropped_630x630.jpg
-
-==================================================
-
-Title: Federal Projections Show Strong Growth in Careers Aligned With Jindal School Programs
-Title Link: https://jindal.utdallas.edu/news/federal-projections-show-strong-growth-in-careers-aligned-with-jindal-school-programs/
-Excerpt: Five of the nation’s fastest-growing occupations are closely aligned with undergraduate programs offered by the Naveen Jindal School of Management, according to new federal employment projections. The U.S. Bureau of Labor Statistics, which released its projections for 2025–35 on Aug. 27, expects employment in those occupations to grow from 15.8% to 34.6%: Data scientists: 34.6% […]
-Meta Details: October 6th, 2026 |Academics
-Image URL: https://jindal.utdallas.edu/files/2026/10/upward_bar_chart_in_utd_colors_630x630.png
 
 ==================================================
 
