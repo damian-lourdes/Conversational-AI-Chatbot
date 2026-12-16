@@ -1781,14 +1781,6 @@ Context: Upcoming Events
 	- Text: Upcoming Events
 	  Href: https://calendar.utdallas.edu/department/jindal/calendar/day?card_size=small&days=366&experience=
 
-Context: UT Dallas University Address
-	- Text: UT Dallas University Address
-	  Href: https://calendar.utdallas.edu/event/ut-dallas-university-address
-
-Context: PLF Fall Graduation Alumni Dinner
-	- Text: PLF Fall Graduation Alumni Dinner
-	  Href: https://calendar.utdallas.edu/event/plf-fall-graduationalumni-dinner
-
 Context: Apply Now
 	- Text: Apply Now
 	  Href: https://jindal.utdallas.edu/admission-requirements/?_ga=2.241799367.453193223.1743428658-29614718.1743199431
